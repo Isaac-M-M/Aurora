@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Comando para Aurora</title>
+</head>
+<body>
+    <h1>Fale com Aurora</h1>
+    <form method="POST">
+        <input type="text" name="comando" placeholder="Digite um comando">
+        <button type="submit">Enviar</button>
+    </form>
+    {% if resposta %}
+        <h3>Resposta:</h3>
+        <p>{{ resposta }}</p>
+    {% endif %}
+</body>
+</html>

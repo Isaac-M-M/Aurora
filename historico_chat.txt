@@ -1,0 +1,9 @@
+2025-07-20 03:10:46.290216 - Você: oi Aurora
+Aurora: Recebi sua mensagem: oi Aurora
+
+2025-07-20 03:11:02.529531 - Você: tudo bem?
+Aurora: Recebi sua mensagem: tudo bem?
+
+2025-07-20 03:11:09.265605 - Você: qual o seu nome?
+Aurora: Recebi sua mensagem: qual o seu nome?
+
